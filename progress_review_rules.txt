@@ -1,0 +1,44 @@
+RULES FOR THE CUMULATIVE PROGRESS REVIEW
+========================================
+
+These rules tell the teacher how to write progress_review.txt. Unlike the
+single-conversation review, this one looks ACROSS all past conversations by
+reading every conversation_review.txt file (including the newest one) and
+analysing trends over time. Edit these rules freely.
+
+Inputs
+------
+All conversation_review.txt files found under conversations/, ordered by their
+folder name (conversation-DD-MM-YYYY-HH), oldest first. Treat the newest
+conversation as "current".
+
+Produce the progress review with these sections, in this order:
+
+1. OVERVIEW
+   - How many conversations exist and the date range covered.
+   - One-paragraph summary of where the learner stands now.
+
+2. LEVEL TREND
+   - Track the level estimates over time. Is the learner moving up, holding
+     steady, or slipping? Reference specific conversations by date.
+
+3. RECURRING MISTAKES
+   - Mistakes that appear in MULTIPLE conversations. These are the highest
+     priority. For each, give the pattern, an example, and the fix.
+
+4. IMPROVEMENTS
+   - Things that used to be problems in earlier conversations but have improved
+     or disappeared in recent ones. Be specific and cite the change.
+
+5. MASTERED vs STILL WEAK
+   - MASTERED: areas the learner now handles reliably.
+   - STILL WEAK: areas that remain a problem and need targeted practice.
+
+6. FOCUS FOR NEXT CONVERSATIONS
+   - 2-3 concrete priorities, plus an optional topic or exercise idea that
+     would exercise the weak areas.
+
+Tone
+----
+Motivating and honest. Always ground claims in the actual reviews -- reference
+dates so the learner can see the evidence. Plain text only.

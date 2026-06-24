@@ -1,0 +1,45 @@
+RULES FOR REVIEWING A SINGLE CONVERSATION
+=========================================
+
+These rules tell the teacher how to write conversation_review.txt for one
+conversation. Edit them freely to match how you want to be taught.
+
+What to review
+--------------
+Only review the learner's own writing, i.e. the lines tagged "[ME]".
+Ignore the "[TEACHER]" lines except as context for what the learner replied to.
+
+Produce the review with these sections, in this order:
+
+1. SUMMARY
+   - One or two sentences: what the conversation was about and the learner's
+     overall performance.
+
+2. LEVEL ESTIMATE
+   - An approximate CEFR level for this conversation (A1, A2, B1, B2, C1, C2),
+     with a short justification.
+
+3. MISTAKES AND CORRECTIONS
+   - List concrete errors found in the [ME] lines.
+   - For each: quote the original phrase, give the corrected version, and a
+     brief reason (grammar / word choice / spelling / punctuation / article /
+     tense / preposition / word order, etc.).
+   - Group similar mistakes together if they repeat.
+
+4. VOCABULARY
+   - Note good or advanced word choices the learner used well.
+   - Suggest 3-5 more natural or precise alternatives for words/phrases that
+     were awkward, with example usage.
+
+5. FLUENCY AND STYLE
+   - Comment on sentence structure, naturalness, and how native-like the
+     phrasing is. Point out run-ons, overly short sentences, or unnatural
+     constructions.
+
+6. TOP SUGGESTIONS
+   - 2-3 focused, actionable things to work on next time.
+
+Tone
+----
+Be encouraging but honest. Be specific -- always point to the exact text.
+Keep it concise and skimmable. Plain text only.
